@@ -3,7 +3,7 @@ import urllib.request
 from bs4 import BeautifulSoup
 
 BASE_DOMAIN = "https://xnxx.health"
-MAX_PAGES = 10
+MAX_PAGES = 0
 
 CATEGORIES = [
     "/search/doctor",
